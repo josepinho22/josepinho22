@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm José 👋
 
-<!--
-**josepinho22/josepinho22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Engineering student** with a strong academic background and hands-on experience in web and mobile development.
 
-Here are some ideas to get you started:
+## 🎓 Education
+- **IT Engineering** — HEIA-FR (Switzerland)  
+  *2 years of academic studies*
+- **Software Engineering Formation** — CESAE Digital (Porto)
+  *Currently finishing*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Technical Skills
+- **Languages:** Java, TypeScript, JavaScript, PHP
+- **Frontend:** Vue.js, Angular (learning React)
+- **Backend:** Java, Laravel, REST APIs
+- **Mobile:** iOS (Swift), learning Android
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, Docker
+
+## 🚀 Current Focus
+- Applying software engineering principles in real-world projects
+- Strengthening backend and API design
+- Expanding React and Android development skills
+
+## 🎯 Career Goal
+- Join a team as a **Junior Software Developer**
+- Continue growing as a software engineer through real-world experience
